@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>Poise Plugin Load Analyzer</title>
+  <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+  <options customize="never" require-scripts="false"/>
+  <license file="LICENSE.txt" mime-type="text/plain"/>
+  <readme file="Readme.txt" mime-type="text/plain"/>
+  <choices-outline><line choice="app"/></choices-outline>
+  <choice id="app" title="Poise Plugin Load Analyzer" visible="false">
+    <pkg-ref id="audio.poise.pluginloadanalyzer.pkg"/>
+  </choice>
+  <pkg-ref id="audio.poise.pluginloadanalyzer.pkg" version="@VERSION@">payload.pkg</pkg-ref>
+  <pkg-ref id="audio.poise.pluginloadanalyzer.pkg">
+    <must-close><app id="audio.poise.pluginloadanalyzer"/></must-close>
+  </pkg-ref>
+</installer-gui-script>

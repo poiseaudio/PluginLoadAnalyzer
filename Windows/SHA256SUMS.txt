@@ -1,0 +1,2 @@
+e91bfa04ff8457e911dea7b93fa1376feae09d2d6a4b7a88123e8b6e3e537916  Poise Plugin Load Analyzer.exe
+dfcfb6b2ab2c32aded598cad50c1d67b218e9e2cc94635164e39cd6925170923  PoiseScanWorker.exe

@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/peizelipersonal/Downloads/Poise-Plugin-Load-Analyzer-1.2.4/build-macos/cmake_install.cmake",
+		"/Users/peizelipersonal/Downloads/Poise-Plugin-Load-Analyzer-1.2.4/build-macos/juce/cmake_install.cmake",
+		"/Users/peizelipersonal/Downloads/Poise-Plugin-Load-Analyzer-1.2.4/build-macos/juce/modules/cmake_install.cmake",
+		"/Users/peizelipersonal/Downloads/Poise-Plugin-Load-Analyzer-1.2.4/build-macos/juce/extras/Build/cmake_install.cmake",
+		"/Users/peizelipersonal/Downloads/Poise-Plugin-Load-Analyzer-1.2.4/build-macos/juce/extras/Build/juceaide/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,4 @@
+ReferenceModelTests 1 0.379824
+AnalyzerBehaviorTests 1 0.509454
+ScannerSelfTest 1 0.505618
+---

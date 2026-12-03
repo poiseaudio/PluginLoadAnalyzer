@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -mmacosx-version-min=11.0 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/ReferenceModelTests.dir/Tests/ReferenceModelTests.cpp.o CMakeFiles/ReferenceModelTests.dir/Source/ReferenceModel.cpp.o -o ReferenceModelTests
